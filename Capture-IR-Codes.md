@@ -1,0 +1,1 @@
+This page will explain how to build a basic circuit to capture your IR codes for later use
