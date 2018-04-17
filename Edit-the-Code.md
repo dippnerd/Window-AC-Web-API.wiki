@@ -1,0 +1,1 @@
+Explanation of the various edits to code that can be done, both simple and advanced, to adapt to your AC
