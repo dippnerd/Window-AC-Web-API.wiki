@@ -1,0 +1,1 @@
+This page will outline how to hack ACs so you can embed the device inside both to use its power and avoid extra wires
