@@ -1,0 +1,1 @@
+Various directions for building circuits for different hardware types (Arduino/NodeMCU/etc)
